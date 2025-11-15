@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MSM Tech Ltd. – Your ultimate technology solutions partner. Web development, AI, mobile app development.">
+    <title>MSM Tech Ltd.</title>
+    <style>
+        /* Reset & Basic Styling */
+        * { margin:0; padding:0; box-sizing:border-box; font-family:Poppins, sans-serif; }
+        body { background:#f5f5f5; color:#333; line-height:1.6; }
+
+        /* Header */
+        header { background:#007BFF; color:#fff; padding:20px 0; }
+        header .container { width:90%; margin:auto; display:flex; justify-content:space-between; align-items:center; }
+        header h1 { font-size:28px; }
+        nav a { color:#fff; margin-left:20px; text-decoration:none; font-weight:500; }
+        nav a:hover { text-decoration:underline; }
+
+        /* Hero Section */
+        .hero { background:#e6f0ff; padding:100px 0; text-align:center; }
+        .hero h2 { font-size:40px; margin-bottom:20px; color:#007BFF; }
+        .hero p { font-size:18px; margin-bottom:30px; }
+        .hero button { padding:15px 30px; background:#007BFF; color:#fff; border:none; cursor:pointer; font-size:16px; border-radius:5px; }
+        .hero button:hover { background:#0056b3; }
+
+        /* Services Section */
+        .services { padding:80px 0; background:#fff; }
+        .services .container { width:90%; margin:auto; display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+        .service-card { background:#f0f0f0; padding:20px; width:250px; border-radius:10px; text-align:center; transition:transform 0.3s; }
+        .service-card:hover { transform:translateY(-5px); }
+        .service-card h3 { color:#007BFF; margin-bottom:10px; }
+        .service-card p { font-size:14px; }
+
+        /* Portfolio Section */
+        .portfolio { padding:80px 0; background:#e6f0ff; text-align:center; }
+        .portfolio h2 { color:#007BFF; margin-bottom:50px; }
+        .portfolio .projects { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+        .project-card { background:#fff; width:250px; padding:15px; border-radius:10px; box-shadow:0 2px 8px rgba(0,0,0,0.1); }
+        .project-card img { width:100%; border-radius:10px; margin-bottom:10px; }
+        .project-card h4 { margin-bottom:5px; color:#007BFF; }
+        .project-card p { font-size:14px; }
+
+        /* Testimonials Section */
+        .testimonials { padding:80px 0; background:#fff; text-align:center; }
+        .testimonials h2 { color:#007BFF; margin-bottom:50px; }
+        .testimonial-card { background:#f0f0f0; padding:20px; margin:10px; border-radius:10px; display:inline-block; width:300px; vertical-align:top; }
+        .testimonial-card p { font-size:14px; margin-bottom:10px; }
+        .testimonial-card h4 { color:#007BFF; }
+
+        /* Contact Section */
+        .contact { padding:80px 0; background:#e6f0ff; text-align:center; }
+        .contact h2 { color:#007BFF; margin-bottom:30px; }
+        .contact form { max-width:500px; margin:auto; display:flex; flex-direction:column; gap:15px; }
+        .contact input, .contact textarea { padding:10px; border-radius:5px; border:1px solid #ccc; width:100%; }
+        .contact button { padding:15px; background:#007BFF; color:#fff; border:none; cursor:pointer; border-radius:5px; font-size:16px; }
+        .contact button:hover { background:#0056b3; }
+
+        /* Footer */
+        footer { background:#007BFF; color:#fff; text-align:center; padding:20px 0; margin-top:50px; }
+        footer p { font-size:14px; }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1>MSM Tech Ltd.</h1>
+            <nav>
+                <a href="#hero">Home</a>
+                <a href="#services">Services</a>
+                <a href="#portfolio">Projects</a>
+                <a href="#testimonials">Clients</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <h2>Your Ultimate Technology Solutions Partner</h2>
+        <p>Web Development, Mobile Apps, AI & ML Solutions, and Design Services.</p>
+        <button>Contact Us</button>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="service-card">
+                <h3>Web Development</h3>
+                <p>Creating custom web applications using HTML, CSS, JS, React, and Django.</p>
+            </div>
+            <div class="service-card">
+                <h3>Mobile Apps</h3>
+                <p>Android & iOS applications using Flutter or React Native.</p>
+            </div>
+            <div class="service-card">
+                <h3>AI & ML</h3>
+                <p>Chatbots, automation, and data analytics solutions.</p>
+            </div>
+            <div class="service-card">
+                <h3>Design Services</h3>
+                <p>UI/UX design, logos, and graphic design solutions.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <h2>Our Projects</h2>
+        <div class="projects">
+            <div class="project-card">
+                <img src="https://via.placeholder.com/250x150" alt="Project 1">
+                <h4>Project 1</h4>
+                <p>Web Application Development</p>
+            </div>
+            <div class="project-card">
+                <img src="https://via.placeholder.com/250x150" alt="Project 2">
+                <h4>Project 2</h4>
+                <p>AI & ML Solution</p>
+            </div>
+            <div class="project-card">
+                <img src="https://via.placeholder.com/250x150" alt="Project 3">
+                <h4>Project 3</h4>
+                <p>Mobile App Development</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <h2>Client Reviews</h2>
+        <div class="testimonial-card">
+            <p>"MSM Tech Ltd. developed our business web app, outstanding work!"</p>
+            <h4>Sultan, Startup</h4>
+        </div>
+        <div class="testimonial-card">
+            <p>"Best choice for AI chatbot projects, highly professional!"</p>
+            <h4>Ronjita, Company</h4>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <form>
+            <input type="text" placeholder="Name" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Write your message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+<!-- MSM Tech Ltd AI Chatbot -->
+<div id="msm-chatbot-root"></div>
+<script>
+  (function() {
+    const style = document.createElement('style');
+    style.innerHTML = `
+      #msm-chatbot-toggle {
+        position: fixed;
+        bottom: 20px; right: 20px;
+        background: #007BFF; color:#fff; border:none;
+        border-radius:50%; width:60px; height:60px;
+        font-size:16px; cursor:pointer;
+        box-shadow:0 4px 8px rgba(0,0,0,0.2);
+        z-index:10000;
+      }
+      #msm-chatbot-box {
+        position: fixed;
+        bottom: 90px; right: 20px;
+        width: 320px; height: 420px;
+        background:#fff; border-radius:15px;
+        box-shadow:0 6px 18px rgba(0,0,0,0.3);
+        display:none; flex-direction:column;
+        overflow:hidden; z-index:10000;
+      }
+      #msm-chatbot-header {
+        background:#007BFF; color:#fff;
+        padding:10px; font-weight:bold; text-align:center;
+      }
+      #msm-chatbot-messages {
+        flex:1; padding:10px; overflow-y:auto; font-size:14px;
+      }
+      .msm-msg { margin:6px 0; padding:8px 10px; border-radius:10px; }
+      .msm-user { background:#007BFF; color:#fff; align-self:flex-end; }
+      .msm-bot { background:#f0f0f0; color:#333; align-self:flex-start; }
+      #msm-chatbot-input { display:flex; border-top:1px solid #ccc; }
+      #msm-chatbot-input input {
+        flex:1; border:none; padding:10px; font-size:14px;
+      }
+      #msm-chatbot-input button {
+        background:#007BFF; color:#fff; border:none; padding:10px 15px; cursor:pointer;
+      }
+    `;
+    document.head.appendChild(style);
+
+    // HTML structure
+    document.getElementById('msm-chatbot-root').innerHTML = `
+      <button id="msm-chatbot-toggle">💬</button>
+      <div id="msm-chatbot-box">
+        <div id="msm-chatbot-header">MSM Assistant</div>
+        <div id="msm-chatbot-messages"></div>
+        <div id="msm-chatbot-input">
+          <input type="text" id="msm-chatbot-text" placeholder="Type a message..." />
+          <button id="msm-chatbot-send">Send</button>
+        </div>
+      </div>
+    `;
+
+    // Script logic
+    const toggle = document.getElementById('msm-chatbot-toggle');
+    const box = document.getElementById('msm-chatbot-box');
+    const messages = document.getElementById('msm-chatbot-messages');
+    const input = document.getElementById('msm-chatbot-text');
+    const send = document.getElementById('msm-chatbot-send');
+
+    let history = [];
+
+    function addMessage(role, text) {
+      const div = document.createElement('div');
+      div.className = 'msm-msg ' + (role === 'user' ? 'msm-user' : 'msm-bot');
+      div.textContent = text;
+      messages.appendChild(div);
+      messages.scrollTop = messages.scrollHeight;
+    }
+
+    async function sendMessage() {
+      const text = input.value.trim();
+      if (!text) return;
+      addMessage('user', text);
+      history.push({ role: 'user', content: text });
+      input.value = '';
+
+      addMessage('bot', 'Typing…');
+
+      const res = await fetch('http://localhost:8787/chat', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ history, input: text })
+      });
+      const data = await res.json();
+
+      messages.lastChild.remove(); // remove "Typing…"
+      if (data.ok) {
+        addMessage('bot', data.answer);
+        history.push({ role: 'assistant', content: data.answer });
+      } else {
+        addMessage('bot', 'Sorry, something went wrong.');
+      }
+    }
+
+    toggle.onclick = () => {
+      box.style.display = (box.style.display === 'flex') ? 'none' : 'flex';
+    };
+    send.onclick = sendMessage;
+    input.addEventListener('keypress', e => { if (e.key === 'Enter') sendMessage(); });
+  })();
+</script>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 MSM Tech Ltd. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
