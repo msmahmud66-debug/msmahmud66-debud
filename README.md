@@ -32,7 +32,7 @@
 
 ## 📫 Connect with Me
 * 🏢 **Agency:** MSM SoftTech IT @Bornomala
-* 🌐 **Portfolio Website:** [https://mahmud308-fbcgp.wordpress.com]
+* 🌐 **Portfolio Website:** https://mahmud308-fbcgp.wordpress.com
 * 🧑‍💻 **LinkedIn:** [linkedin.com/in/sultanrajmahmud](https://www.linkedin.com/in/sultanrajmahmud)
 * 🌟 **Freelancer:** [freelancer.com/u/msmahmud66](https://www.freelancer.com/u/msmahmud66)
 * 🛠️ **Upwork:** [upwork.com/freelancers/~01492af36223693dde](https://www.upwork.com/freelancers/~01492af36223693dde)
