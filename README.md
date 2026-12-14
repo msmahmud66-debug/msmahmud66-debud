@@ -1,48 +1,45 @@
-# msmahmud66-debud
-<h1 align="center">👋 Hi, I'm Sultan Mahmud</h1>
-<h3 align="center">Software Developer | AI Specialist | Freelancer</h3>
+# 👋 Hi, I'm Md. Sultan Mahmud
 
-<p align="center">
-  🔹 Python | C++ | Django | HTML/CSS/JS <br>
-  🔹 AI Tools | Automation | Web Scraping | APIs <br>
-  🔹 Freelancer | Problem Solver | Tech Explorer
-</p>
+### Founder & AI Developer at **MSM SoftTech IT @Bornomala**
+🔹 Python | C++ | Django | HTML/CSS/JS  
+🔹 AI Tools | Automation | Web Scraping | APIs  
+🔹 Custom AI Assistants & Software Solutions for Global Clients  
 
 ---
 
-### 🛠️ Tech Stack
-- **Languages**: Python, C++, JavaScript, HTML, CSS
-- **Frameworks**: Django, Flask, Bootstrap, Tailwind
-- **AI & Tools**: OpenAI API, TensorFlow, Pandas, NumPy, Scikit-learn
-- **Other**: Git, GitHub, Linux, REST APIs
+## 🛠 Tech Stack
+* **Languages:** Python, C++, JavaScript, HTML, CSS
+* **Frameworks:** Django, Flask, Bootstrap, Tailwind
+* **AI & Tools:** OpenAI API, TensorFlow, Pandas, NumPy, Scikit-learn
+* **Other:** Git, GitHub, Linux, REST APIs
 
 ---
 
-### 🌟 Featured Projects
-- 🔧 [AI Content Generator](https://github.com/msmahmud66-debug/ai-content-generator) – A tool that generates blog content using OpenAI.
-- ⚙️ [Web Scraper Bot](https://github.com/msmahmud66-debug/web-scraper-bot) – Scrapes dynamic websites and exports to Excel.
-- 📊 [Data Visualizer](https://github.com/msmahmud66-debug/data-visualizer) – Plots graphs from any CSV using Matplotlib.
-> *(Add links to real or demo projects as you upload them)*
+## 🌟 Featured Projects
+* 📝 **AI Content Generator** – A tool that generates blog content using OpenAI API.
+* 🌐 **Web Scraper Bot** – Scrapes dynamic websites and exports structured data to Excel.
+* 📊 **Data Visualizer** – Plots interactive graphs from CSV datasets using Matplotlib.
 
 ---
 
-### 📈 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=msmahmud66-debug&show_icons=true&theme=dark" />
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=msmahmud66-debug&theme=dark" />
-</p>
+## 📈 GitHub Stats
+
+![msmahmud66-debug's GitHub Stats](https://github-readme-stats.vercel.app/api?username=msmahmud66-debug&show_icons=true&theme=radical)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=msmahmud66-debug&theme=radical)
 
 ---
 
-### 📬 Connect with Me
-- 🌟 **Freelancer:** [freelancer.com/u/msmahmud66](https://www.freelancer.com/u/msmahmud66)  
-- 🛠️ **Upwork:** [upwork.com/freelancers/~01492af36223693dde](https://www.upwork.com/freelancers/~01492af36223693dde)  
-- 🧑‍💻 **LinkedIn:** [linkedin.com/in/sultanrajmahmud](https://www.linkedin.com/in/sultanrajmahmud)  
-- 💼 **Fiverr:** *(https://www.fiverr.com/sultanmahmud66)*  
-- 🌐 **Portfolio Website:** *(https://sultanrajmahmud.wordpress.com/)*  
-- 📧 **Email:** ms.mahmud66@gmail.com
-
+## 📫 Connect with Me
+* 🏢 **Agency:** MSM SoftTech IT @Bornomala
+* 🌐 **Portfolio Website:** [https://mahmud308-fbcgp.wordpress.com]
+* 🧑‍💻 **LinkedIn:** [linkedin.com/in/sultanrajmahmud](https://www.linkedin.com/in/sultanrajmahmud)
+* 🌟 **Freelancer:** [freelancer.com/u/msmahmud66](https://www.freelancer.com/u/msmahmud66)
+* 🛠️ **Upwork:** [upwork.com/freelancers/~01492af36223693dde](https://www.upwork.com/freelancers/~01492af36223693dde)
+* 💼 **Fiverr:** [fiverr.com/sultanmahmud66](https://www.fiverr.com/sultanmahmud66)
+* 📧 **Email:** ms.mahmud66@gmail.com
 
 ---
 
-<p align="center">🚀 I build tools to automate your ideas into software!</p>
+🚀 *I build smart AI tools and software to automate ideas into reality!*
+
